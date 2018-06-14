@@ -72,5 +72,5 @@ composer-playground
 * Нажать кнопку Extensions
 * Набрать "composer" в строке поиска
 * Нажать Install рядом с плагином Hyperledger Composer 
-
-После установки нажать кнопку Reload 
+![Hyperledger Composer plugin](img/image6.png)
+* После установки нажать кнопку Reload 
