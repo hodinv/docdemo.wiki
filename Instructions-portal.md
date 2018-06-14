@@ -1,1 +1,1 @@
-## [Hyperledger instructions](hyperledger/index.md)
+## [Hyperledger instructions](Инструкция-по-работе-с-Hyperledger-Fabric)
