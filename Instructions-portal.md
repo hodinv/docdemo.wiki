@@ -1,1 +1,0 @@
-## [Hyperledger instructions](Инструкция-по-работе-с-Hyperledger-Fabric)
